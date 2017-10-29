@@ -3,7 +3,7 @@
 A 'bot, short for "robot", is an automated program with a network presence that may seem like a human user which provide functionality that might not yet be built into network specifications.  When well configured they provide helpful or important functions where a human with sufficient Power Level or privileges may not be immediately available.  However they can be seen as annoyances, i.e when a "Trivia 'Bot" interjects questions every few seconds, to produce room activity. 
 
 ### Double Bridging
-This happens when a user joins both a Portal Room and a Plumbed Room.  This is annoying for such a user, Matrix room Admin's and other room members.  Messages and notifications can be doubled for one intended content stream.
+This happens when a user joins both a [Portal Room](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#portal-room) and a [Plumbed Room](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#plumbed-room).  This is annoying for such a user, Matrix room Admin's and other room members.  Messages and notifications can be doubled for one intended content stream.  It is recommended that a native Matrix user only join [Plumbed Rooms](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#plumbed-room) if both might be available, searching the Matrix directory first.
 
 ### E2EE 
 End to End Encryption.
