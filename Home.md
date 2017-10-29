@@ -6,8 +6,8 @@ If it is believed things might change, that is a "roadmap" item.  If there is ac
 
 Also, GitHub automatically does something great with headers in Wiki pages, it makes them Anchors, so links with fragments can point directly to that spot on the page.  Please create content with that in mind and learn to use this functionality as it is **very helpful**
 
-For live help with Matrix, in a users' room which is unaffiliated and open to answering newbie questions, visit: #Help:matrix.org .
+For live help with Matrix, in a users' room which is unaffiliated and open to answering newbie questions, visit: [#Help:matrix.org](https://matrix.to/#/#Help:matrix.org) .
  
-For moderation issues and discussion of abuses or lack of moderation and community management, unaffiliated and neutral, visit: #Regulators:matrix.org .
+For moderation issues and discussion of abuses or lack of moderation and community management, unaffiliated and neutral, visit: [#Regulators:matrix.org](https://matrix.to/#/#Regulators:matrix.org) .
 
 Thanks and enjoy!
