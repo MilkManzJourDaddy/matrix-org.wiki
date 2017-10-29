@@ -4,7 +4,10 @@ Please keep things objective, in descending alphanumeric order, orderly, concise
 
 If it is believed things might change, that is a "roadmap" item.  If there is active discussion which may result in changes having effect on an item herein, please link to the issue tracking, or any other active discussion.
 
-Also, GitHub automatically does something great with headers in Wiki pages, it makes them Anchors, so links with fragments can point directly to that spot on the page.  Please create content with that in mind and learn to use this functionality as it is **very helpful**.
+Also, GitHub automatically does something great with headers in Wiki pages, it makes them Anchors, so links with fragments can point directly to that spot on the page.  Please create content with that in mind and learn to use this functionality as it is **very helpful**
 
+For live help with Matrix, in a users' room which is unaffiliated and open to answering newbie questions, visit: #Help:matrix.org .
+ 
+For moderation issues and discussion of abuses or lack of moderation and community management, unaffiliated and neutral, visit: #Regulators:matrix.org .
 
 Thanks and enjoy!
