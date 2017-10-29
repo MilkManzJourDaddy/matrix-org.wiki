@@ -1,4 +1,6 @@
 
+### E2EE 
+End to End Encryption.
 
 ### MXID 
 A Matrix ID  
