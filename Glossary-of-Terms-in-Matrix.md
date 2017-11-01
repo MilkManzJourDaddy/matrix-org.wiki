@@ -14,7 +14,7 @@ Centralized is the complete opposite of Decentralized models such as [Federated]
 This happens when a user joins both a [Portal Room](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#portal-room) and a [Plumbed Room](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#plumbed-room).  This is annoying for such a user, Matrix room Admin's and other room members.  Messages and notifications can be doubled for one intended content stream.  It is recommended that a native Matrix user only join [Plumbed Rooms](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#plumbed-room) if both might be available, searching the Matrix directory first.
 
 ### E2EE 
-End to End Encryption.
+End to End Encryption.  
 See also: [Why is E2EE not recommended in Public Rooms](https://github.com/MilkManzJourDaddy/matrix-org/wiki/FAQ#why-is-e2ee-not-recommended-in-public-rooms).
 
 ### Federated
@@ -22,12 +22,11 @@ Decentralized connection of servers that are not under the control of a Central 
 ![Better Overview of Network Topologies, rough draft.](https://user-images.githubusercontent.com/25986477/30628328-3955834c-9dc5-11e7-8351-958a3ec51be3.png)
 
 ### Homeserver
-A homeserver is a Matrix server to which Matrix Clients connect.  They stay connected to other Homeservers by Federation, are responsible for keeping room contents synchronized across federated Homeservers, and user preferences in sync' over multiple Matrix Clients.  At the time of this writing, the only Homeserver with a stable release is Synapse.
+A homeserver is a Matrix server to which Matrix Clients connect.  They stay connected to other Homeservers by Federation, are responsible for keeping room contents synchronized across federated Homeservers, and user preferences in sync' over multiple Matrix Clients.  At the time of this writing, the only Homeserver with a stable release is Synapse.  
 See also: https://matrix.org/docs/projects/try-matrix-now.html#servers
 
 ### MXID 
-A Matrix ID  
-
+A Matrix ID.  
 See also: [What is a MXID?](https://matrix.org/docs/guides/faq.html#what-is-a-mxid)
 
 ### Room Alias 
@@ -37,7 +36,7 @@ An Alias for a Matrix Room, used instead of a Room ID, can be compared to an int
 Room IDs contain a string of characters generated during the room's creation and are generally not assignable by users.  They contain the Homeserver of the MXID of the user who created the room.
 
 ### Sigil Identifier Characters
-Characters used in Matrix for Identifiers and Aliases i.e.: `#`, `@`, `!`, `+`, and `$`. 
+Characters used in Matrix for Identifiers and Aliases i.e.: `#`, `@`, `!`, `+`, and `$`.  
 See: [Common Identifier Format](https://matrix.org/docs/spec/appendices.html#common-identifier-format)
 
 ### P2P
@@ -49,7 +48,7 @@ A room in Matrix that has manually been bridged or linked to another network  Th
 See also: https://github.com/matrix-org/matrix-appservice-irc/wiki/Permissioning-in-Portal-vs-Plumbed-rooms#plumbed-rooms
 
 ### Portal Room
-A room in Matrix that has been automatically created to a bridged network  This is typically done by an "appservice" 'bot from scanning the other network, or when users issue commands to join the other network.  Often this is seen with IRC.
+A room in Matrix that has been automatically created to a bridged network  This is typically done by an "appservice" 'bot from scanning the other network, or when users issue commands to join the other network.  Often this is seen with IRC.  
 See also: https://github.com/matrix-org/matrix-appservice-irc/wiki/Permissioning-in-Portal-vs-Plumbed-rooms#portal-rooms
 
 ### Power Level
