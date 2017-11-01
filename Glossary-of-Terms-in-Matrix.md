@@ -7,7 +7,7 @@ A "bouncer" is actually a term from IRC.  However, it can be useful to describe 
 See also: https://en.wikipedia.org/wiki/BNC_(software)#IRC
 
 ### Centralized
-Centralized is the complete opposite of Decentralized models such as Federated or P2P.  A Central Authority has control over much of the User eXperience and can dictate or censor much, subject to their politics or possibly on a whim.  Examples include Facebook™, Twitter™, Reddit™, Youtube™, and many other popular sites.
+Centralized is the complete opposite of Decentralized models such as [Federated](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#federated) or [P2P](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#p2p).  A Central Authority has control over much of the User eXperience and can dictate or censor much, subject to their politics or possibly on a whim.  Examples include Facebook™, Twitter™, Reddit™, Youtube™, and many other popular sites.
 ![Better Overview of Network Topologies, rough draft.](https://user-images.githubusercontent.com/25986477/30628328-3955834c-9dc5-11e7-8351-958a3ec51be3.png)
 
 ### Double Bridging
@@ -18,11 +18,12 @@ End to End Encryption.
 See also: [Why is E2EE not recommended in Public Rooms](https://github.com/MilkManzJourDaddy/matrix-org/wiki/FAQ#why-is-e2ee-not-recommended-in-public-rooms).
 
 ### Federated
-Decentralized connection of servers that are not under the control of a Central Authority, aside from Internet Service Providers or government agencies.  Clients connect to these servers.  A common example of this happens with mailto: protocol for Electronic Mail.  Matrix is Federated, and so is Mastodon.
+Decentralized connection of servers that are not under the control of a Central Authority, aside from Internet Service Providers or government agencies.  Clients connect to these servers.  A common example of this happens with mailto: protocol for Electronic Mail.  Matrix is Federated, and so is Mastodon.  Compare with [Centralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#centralized)
 ![Better Overview of Network Topologies, rough draft.](https://user-images.githubusercontent.com/25986477/30628328-3955834c-9dc5-11e7-8351-958a3ec51be3.png)
 
 ### Homeserver
-A homeserver is a Matrix server to which Matrix Clients connect, which stays connected to other Homeservers by Federation, and is responsible for keeping room contents synchronized across federated Homeservers, and user preferences in sync' over multiple Matrix Clients.
+A homeserver is a Matrix server to which Matrix Clients connect.  They stay connected to other Homeservers by Federation, are responsible for keeping room contents synchronized across federated Homeservers, and user preferences in sync' over multiple Matrix Clients.  At the time of this writing, the only Homeserver with a stable release is Synapse.
+See also: https://matrix.org/docs/projects/try-matrix-now.html#servers
 
 ### MXID 
 A Matrix ID  
@@ -40,14 +41,16 @@ Characters used in Matrix for Identifiers and Aliases i.e.: `#`, `@`, `!`, `+`, 
 See: [Common Identifier Format](https://matrix.org/docs/spec/appendices.html#common-identifier-format)
 
 ### P2P
-Decentralized, Peer-to-Peer serverless connections of clients without any control from a Central Authority other than an Internet Service Provider or government agency.  An example of this is GNU Ring.
+Decentralized, Peer-to-Peer serverless connections of clients without any control from a Central Authority other than an Internet Service Provider or government agency.  An example of this is GNU Ring. Compare with [Centralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#centralized)
 ![Better Overview of Network Topologies, rough draft.](https://user-images.githubusercontent.com/25986477/30628328-3955834c-9dc5-11e7-8351-958a3ec51be3.png)
 
 ### Plumbed Room
-A room in Matrix that has manually been bridged or linked to another network  This is typically done by a Matrix room Admin' or other with sufficient Power Level.
+A room in Matrix that has manually been bridged or linked to another network  This is typically done by a Matrix room Admin' or other with sufficient Power Level.  
+See also: https://github.com/matrix-org/matrix-appservice-irc/wiki/Permissioning-in-Portal-vs-Plumbed-rooms#plumbed-rooms
 
 ### Portal Room
 A room in Matrix that has been automatically created to a bridged network  This is typically done by an "appservice" 'bot from scanning the other network, or when users issue commands to join the other network.  Often this is seen with IRC.
+See also: https://github.com/matrix-org/matrix-appservice-irc/wiki/Permissioning-in-Portal-vs-Plumbed-rooms#portal-rooms
 
 ### Power Level
 A numerical variable assigned to users in rooms, and settings in rooms, whereas a user requires a sufficient Power Level to manipulate those settings.  Often abbreviated "PL", and given with actual numbers, i.e. "PL-100".  PL-100 is the maximum Power Level in a room, and users at that level are permitted to modify all settings.  Note: Generally a PL-100 may only demote themselves, so caution in giving out that PL is advised. 
