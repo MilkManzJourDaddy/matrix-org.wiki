@@ -20,6 +20,11 @@ In Matrix a Community is a group of rooms with common members, themes, interests
 
 A distinction should be made between a [Homeserver](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#homeserver) and the [Communities](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#community) of people, possibly from various homeservers, who populate rooms, and share common interests.
 
+### Decentralized
+This generally describes network topologies such as Decentralized-[Federated](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#federated), Decentralized-[P2P](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#p2p), and perhaps Decentralized-[IoT](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#iot).  See those entries for more details.
+
+![Better Overview of Network Topologies, rough draft.](https://user-images.githubusercontent.com/25986477/30628328-3955834c-9dc5-11e7-8351-958a3ec51be3.png)
+
 ### Double Bridging
 Not to be confused with [Multi-Network Bridging](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#multi-network-bridging).  
 
@@ -30,7 +35,7 @@ End to End Encryption.
 See also: [Why is E2EE not recommended in Public Rooms](https://github.com/MilkManzJourDaddy/matrix-org/wiki/FAQ#why-is-e2ee-not-recommended-in-public-rooms).
 
 ### Federated
-Decentralized connection of servers that are not under the control of a Central Authority, aside from Internet Service Providers or government agencies.  Clients connect to these servers.  A common example of this happens with mailto: protocol for Electronic Mail.  Matrix is Federated, and so is Mastodon.  Compare with [Centralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#centralized)
+Decentralized connection of servers that are not under the control of a Central Authority, aside from Internet Service Providers or government agencies.  Clients connect to these servers.  A common example of this happens with mailto: protocol for Electronic Mail.  Matrix is Federated, and so is Mastodon.  Due to confusion with terms used to differentiate between various topologies, it is recommended to use the term "Decentralized-Federated".  Compare with [Centralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#centralized)
 ![Better Overview of Network Topologies, rough draft.](https://user-images.githubusercontent.com/25986477/30628328-3955834c-9dc5-11e7-8351-958a3ec51be3.png)
 
 ### Homeserver
@@ -38,6 +43,9 @@ A homeserver is a Matrix server to which Matrix Clients connect.  They stay conn
 See also: https://matrix.org/docs/projects/try-matrix-now.html#servers
 
 A distinction should be made between a [Homeserver](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#homeserver) and the [Communities](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#community) of people, possibly from various homeservers, who populate rooms, and share common interests.
+
+### IoT
+While IoT may work in a manner similar to Decentralized-[P2P](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#p2p), there are some differences, beyond the scope of this Glossary.  However IoT is often automated without a human at the client, and may be under the control of a [Centralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#centralized) Authority.  Due to confusion with terms used to differentiate between various topologies, it is recommended to use the term "Decentralized-IoT".
 
 ### Multi-Network Bridging
 Multi-Network Bridging is simply when Matrix, or a Matrix Room is the "glue" or proxy between more than one network.  Room members may require some adjustment in overcoming something new.  But if all is working well, this should not be an issue, other than resistance to something new, a.k.a "FUD" (Fear, Uncertainty, Doubt).
@@ -47,7 +55,7 @@ A Matrix ID.
 See also: [What is a MXID?](https://matrix.org/docs/guides/faq.html#what-is-a-mxid)
 
 ### P2P
-Decentralized, Peer-to-Peer serverless connections of clients without any control from a Central Authority other than an Internet Service Provider or government agency.  An example of this is GNU Ring. Compare with [Centralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#centralized)
+[Dedentralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#decentralized), Peer-to-Peer serverless connections of clients without any control from a Central Authority other than an Internet Service Provider or government agency.  An example of this is GNU Ring. Due to confusion with terms used to differentiate between terms used for various topologies, it is recommended to use the term "Decentralized-P2P".Compare with [Centralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#centralized)
 ![Better Overview of Network Topologies, rough draft.](https://user-images.githubusercontent.com/25986477/30628328-3955834c-9dc5-11e7-8351-958a3ec51be3.png)
 
 ### Permalink
