@@ -3,3 +3,5 @@ Anyone running a Matrix room, it is highly recommend you fully control any IRC w
 Anyone who gets IRC channel Operator status might have a grudge against or FUD (Fear, Uncertainty, Doubt) reguarding Matrix.  And Op's go rogue, or give Op's to an unvetted person.  Hostile Takeovers of IRC channels do happen.  Plan on this adversely effecting your Matrix Room and the Community.  
 
 It happens just with the monthly PIA-Freenode IRC Network purges of idle or infrequently connecting [MXID](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#mxid)s. **IF** members rejoin, they certainly will be asking "WTF?!?!", and you will have to explain to every one of them.
+
+And while **all** who get Op'S' (channel Operator Status) in the IRC chan' **will** automaticly have Power Level 50 (Moderator) in your Matrix Room, you will have absolutely **NO** reciprocal power to moderate, or anything not assigned by an Op'/Founder, et cetera.
