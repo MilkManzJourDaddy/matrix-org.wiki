@@ -1,0 +1,5 @@
+Anyone running a Matrix room, it is highly recommend you fully control any IRC where you bridge, as **ANY** channel Operator could decimate your room in a single blow, kickbanning almost everyone, except maybe Admin's PL100. Maybe no big deal on IRC, but it could do long term damage to a Matrix community, even after you sever the bridge/link, and manually re-invite hundreds of users. Will they accept? 
+
+Anyone who gets IRC channel Operator status might have a grudge against or FUD (Fear, Uncertainty, Doubt) reguarding Matrix.  And Op's go rogue, or give Op's to an unvetted person.  Hostile Takeovers of IRC channels do happen.  Plan on this adversely effecting your Matrix Room and the Community.  
+
+It happens just with the monthly PIA-Freenode IRC Network purges of idle or infrequently connecting [MXID](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#mxid)s. **IF** members rejoin, they certainly will be asking "WTF?!?!", and you will have to explain to every one of them.
