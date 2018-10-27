@@ -48,6 +48,8 @@ A distinction should be made between a [Homeserver](https://github.com/MilkManzJ
 While IoT may work in a manner similar to Decentralized-[P2P](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#p2p), there are some differences, beyond the scope of this Glossary.  However IoT is often automated without a human at the client, and may be under the control of a [Centralized](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#centralized) Authority.  Due to confusion with terms used to differentiate between various topologies, it is recommended to use the term "Decentralized-IoT".
 
 ### Multi-Network Bridging
+Not to be confused with [Double Bridging](https://github.com/MilkManzJourDaddy/matrix-org/wiki/Glossary-of-Terms-in-Matrix#double-bridging)
+
 Multi-Network Bridging is simply when Matrix, or a Matrix Room is the "glue" or proxy between more than one network.  Room members may require some adjustment in overcoming something new.  But if all is working well, this should not be an issue, other than resistance to something new, a.k.a "FUD" (Fear, Uncertainty, Doubt).
 
 ### MXID 
